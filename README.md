@@ -34,8 +34,8 @@
 ## 🔭 I'm currently working on
 
 - Microservices Testing Automation Framework.
-- Cypress Web Automation
-- Appium Python Mobile Automation.
+- Cypress/Playwright Web Automation
+- Appium Mobile Automation.
 - Working on Creating a Single Automation Framework that will be able to run UI/API/Mobile Automated Tests Automatically. 
 - Postman Newman Automated Test. 
 <p align="center">    
@@ -52,11 +52,11 @@
 seamless user experience and functionality across various devices which gave
 <b>20% improvement in overall software stability and performance</b>
 
--Guided and trained 5 Junior QA team members on test automation best practices,
+-Guided and trained 8 Junior QA team members on test automation best practices,
 resulting in a  <b>40% decrease in test execution time and a 25% increase in test
 coverage </b>
 
--Engineered automation scripts using Cypress and typescript to increase testing
+-Engineered automation scripts using Playwright, Cypress and typescript to increase testing
 efficiency, resulting in a<b> 40% reduction in manual testing time and a 25% increase
 in test coverage</b>
 
@@ -68,9 +68,9 @@ in test coverage</b>
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=smitsavla00&repo=AutomationFramework)](https://github.com/smitsavla00/AutomationFramework)
 
-[Automated Regression Testing Framework Java](https://github.com/smitsavla00/): A comprehensive automated regression testing framework developed using Selenium WebDriver and Java.
+[Automated Regression Testing Framework Java](https://github.com/smitsavla00/): A comprehensive automated regression testing framework developed using Playwright.
 
-[Automated Regression Testing Framework Python](https://github.com/smitsavla00/): A comprehensive automated regression testing framework developed using Selenium WebDriver and Python. -->
+[Automated Regression Testing Framework Python](https://github.com/smitsavla00/): A comprehensive automated regression testing framework developed using Appium. -->
 
 
 ## 💼 Technical Skills
